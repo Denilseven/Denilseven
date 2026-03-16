@@ -1,9 +1,7 @@
 Hello! I'm Denil 👾
-- Game Dev (initially Unity, now learning [raylib](https://www.raylib.com/) with C/C++)
-- Currently on uni
+- Currently on university
+- Game Dev (Unity/C#, now learning [raylib](https://www.raylib.com/) with C/C++)
 - I took [CS50x](https://cs50.harvard.edu/x/)!
-- Web Dev sometimes (I like coding CSS by hand XD)
-- Dev Dev
-- I use Linux Mint + i3wm btw
+- On Linux Mint 🐧 + i3wm
 
-Have a great day!
+_Have a great day!_
